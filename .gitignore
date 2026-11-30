@@ -30,3 +30,4 @@ scratch*
 .cora/
 .DS_Store
 Thumbs.db
+.firebase/
